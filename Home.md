@@ -64,6 +64,8 @@ bootstrap
 
 - [ng-lightning](http://ng-lightning.github.io/ng-lightning/#/): http://ng-lightning.github.io/ng-lightning/#/
 
+- https://github.com/IronPans/freeng
+
 #####
 
 https://github.com/surmon-china/angular-admin
