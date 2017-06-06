@@ -113,3 +113,8 @@ https://github.com/hstarorg/ngx-modular-platform
 [http://asdfblog.com/](http://asdfblog.com/)
 
 [angular2 issues](https://github.com/kittencup/angular2-ama-cn/issues)
+
+
+##### 怎样理解Angular2中的ViewContainerRef，ViewRef和TemplateRef？
+
+https://www.zhihu.com/question/54554874
