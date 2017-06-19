@@ -37,6 +37,9 @@ http://lbs.amap.com/api/javascript-api/summary/
 ##### 开源
 
 - https://github.com/greengerong/rebirth
+- https://onsen.io/v2/docs/guide/angular2/
+- [PrimeNg](https://www.primefaces.org/primeng/): https://www.primefaces.org/primeng/
+- [ng-lightning](http://ng-lightning.github.io/ng-lightning/#/): http://ng-lightning.github.io/ng-lightning/#/
 
 ##### angular 2 组件
 
@@ -59,10 +62,7 @@ http://lbs.amap.com/api/javascript-api/summary/
 bootstrap
 - [ng2-bootstrap](http://valor-software.com/ng2-bootstrap/#/) : http://valor-software.com/ng2-bootstrap/#/
 
-一套优秀的企业级Angular组件库
-- [PrimeNg](https://www.primefaces.org/primeng/): https://www.primefaces.org/primeng/
 
-- [ng-lightning](http://ng-lightning.github.io/ng-lightning/#/): http://ng-lightning.github.io/ng-lightning/#/
 
 - https://github.com/IronPans/freeng
 
