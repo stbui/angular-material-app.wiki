@@ -1,38 +1,3 @@
-#### 本地接口API
-```
-npm install -g json-server
-json-server ./src/app/todo/todo.data.json
-json-server ./src/assets/data/data.json
-```
-
-#### 过安装的模块
-```
-npm install --save angular-in-memory-web-api
-npm i -S angular2-datatable
-npm install ngx-quill --save
-npm install --save normalize.css
-
-npm install --save echarts
-npm install --save-dev @types/echarts
-
-npm install --save markdown-it
-npm install --save-dev @types/markdown-it
-
--- pm install --save ng2-ckeditor --
--- npm install --save ckeditor --
--- npm install --save-dev @types/ckeditor -- 
-
-```
-
-####
-```
-npm install --save material-design-lite
-npm install --save ng2-bootstrap bootstrap@next
-npm install --save ng2-validation
-```
-
-http://lbs.amap.com/api/javascript-api/summary/
-
 
 ##### 开源
 
