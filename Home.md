@@ -5,6 +5,7 @@
 - https://onsen.io/v2/docs/guide/angular2/
 - [PrimeNg](https://www.primefaces.org/primeng/): https://www.primefaces.org/primeng/
 - [ng-lightning](http://ng-lightning.github.io/ng-lightning/#/): http://ng-lightning.github.io/ng-lightning/#/
+- [jqwidgets](http://www.jqwidgets.com/angular/)
 
 ##### angular 2 组件
 
