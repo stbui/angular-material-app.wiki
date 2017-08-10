@@ -65,6 +65,8 @@ https://dribbble.com/shots/3250690-Covalent-Material-Design-Sketch-Template-beta
 
 https://github.com/hstarorg/ngx-modular-platform
 
+https://github.com/wangdicoder/angular-material-dashboard
+
 
 ### 教程
 
