@@ -92,6 +92,8 @@ http://jasonwatmore.com/post/2017/06/25/angular-2-4-alert-toaster-notifications
 
 UI组件：
 
+https://github.com/brillout/awesome-angular-components
+
 Display overlay / modal / alert / dialog / lightbox / popup
 
 angular2-modal - Angular2 Modal / Dialog window.
