@@ -12,6 +12,8 @@
 
 https://github.com/colmena/colmena
 
+https://github.com/ngx-rocket/generator-ngx-rocket
+
 [@angular/material](https://github.com/angular/material2)
 
 [flex-layout](https://github.com/angular/flex-layout)
