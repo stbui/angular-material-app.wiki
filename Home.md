@@ -1,6 +1,7 @@
 
 ##### 开源
 
+- https://cipchk.github.io/ngx-weui/
 - https://github.com/housseindjirdeh/angular2-hn
 - https://github.com/greengerong/rebirth
 - https://onsen.io/v2/docs/guide/angular2/
