@@ -105,3 +105,6 @@ https://github.com/xieziyu/angular2-draggable
 https://github.com/akserg/ng2-dnd
 https://github.com/valor-software/ng2-dragula
 https://github.com/ObaidUrRehman/ng2-drag-drop
+
+// avatar png
+https://github.com/adorableio/avatars-api
