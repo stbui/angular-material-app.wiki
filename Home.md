@@ -162,3 +162,5 @@ https://github.com/ObaidUrRehman/ng2-drag-drop
 
 // avatar png
 https://github.com/adorableio/avatars-api
+
+https://gitee.com/xfdm/FCat
