@@ -4,7 +4,9 @@
 去官网下载安装：https://nodejs.org/en/download/
 
 * 2、设置npm的全局镜像，指向taobao
+```
 npm config set registry https://registry.npm.taobao.org
+```
 
 * 3、克隆项目
 ```
